@@ -1,5 +1,5 @@
 # MakeTheMusicAI
-![Neuromusix GUI](GUI.png)
+![MakeTheMusicAI GUI](GUI.png)
 
 IMPORTANT NOTE!!!
 https://drive.google.com/file/d/1eIkRQ--aeGWF21L2gHVwiBssoj29Ybdo/view?usp=drive_link
