@@ -11,3 +11,4 @@ It is a computer program (written in Python) whose built-in neural network is ca
 A user can add drums (rock or electronic) or bass line to the melody, change synthesizer, export the melody in MP3 or MIDI.
 All the attribution and tutorial files are in the “textfiles” folder.
 
+THIS CODE IS NOW KAZAKHSTAN COPYRIGHT-REGISTERED.
